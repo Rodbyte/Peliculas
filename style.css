@@ -1,0 +1,144 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+}
+body{
+    margin: 0;
+    background-color: black;
+}
+
+#cont_principal {
+    background-color: rgb(3, 3, 3);
+    padding: 2rem;
+    min-height: 100vh;
+}
+
+#peliculas {
+    background-color: rgb(21, 21, 21);
+    padding: 2rem;
+    border-radius: 0.75rem;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap : 1rem;
+}
+
+img {
+    border-radius: 0.5rem;
+}
+#contenedor{
+    background-color: red;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    padding: 20px;
+}
+.card{
+    text-align: center;
+    padding: 10px;
+}
+.separador{
+    height: 50PX;
+    background: linear-gradient(to bottom, rgb(160, 2, 2), transparent);
+    background-color: black;
+}
+
+.mov1{
+    transition: transform 0.3s ease;
+}
+.mov1:hover{
+    transform: scale(1.05);
+    box-shadow: 10px 10px 20px rgb(230, 2, 146);
+} 
+.mov2{
+    transition: transform 0.3s ease;
+}
+.mov2:hover{
+    transform: scale(1.05);
+    box-shadow: 10px 10px 20px rgb(179, 75, 10);
+}
+.mov3{
+    transition: transform 0.3s ease;
+}
+.mov3:hover{
+    transform: scale(1.05);
+    box-shadow: 10px 10px 20px rgb(160, 157, 70);
+}
+.mov4{
+    transition: transform 0.3s ease;
+}
+.mov4:hover{
+    transform: scale(1.05);
+    box-shadow: 10px 10px 20px rgb(165, 165, 165);
+}
+.mov5{
+    transition: transform 0.3s ease;
+}
+.mov5:hover{
+    transform: scale(1.05);
+    box-shadow: 10px 10px 20px rgb(118, 113, 113);
+}
+.mov6{
+    transition: transform 0.3s ease;
+}
+.mov6:hover{
+    transform: scale(1.05);
+    box-shadow: 10px 10px 20px rgb(151, 80, 5);
+}
+.mov7{
+    transition: transform 0.3s ease;
+}
+.mov7:hover{
+    transform: scale(1.05);
+    box-shadow: 10px 10px 20px rgb(60, 145, 24);
+}
+.mov8{
+    transition: transform 0.3s ease;
+}
+.mov8:hover{
+    transform: scale(1.05);
+    box-shadow: 10px 10px 20px rgb(151, 20, 5);
+}
+.user{
+    margin-top: 100px;
+    margin-left: 60%;
+    width: 50px;
+    height: 50px;
+    transition: transform 0.5s ease;
+    background-color: red;
+    border: solid rgb(0, 0, 0) 2px;
+    border-radius: 10px;
+}
+.user:hover{
+    transition: scale(1.06);
+    box-shadow: 10px 10px 20px black;
+}
+.logot{
+    width: 450px;
+    height: 100px;
+}
+.busc{
+    margin-top: 100px;
+    margin-left: 10px;
+    width: 50px;
+    height: 50px;
+    transition: transform 0.5s ease;
+    background-color: red;
+    border: solid rgb(0, 0, 0) 2px;
+    border-radius: 10px;
+}
+.busc:hover{
+    transition: scale(1.06);
+    box-shadow: 10px 10px 20px black;
+}
+footer{
+    height: 200px;
+    width: 100%;
+    background-color: red;
+    color: white;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+
+}
